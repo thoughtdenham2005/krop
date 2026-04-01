@@ -1,0 +1,47 @@
+name: krop
+description: "A complete precision agricultural app for PutraHack"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  phosphor_flutter: ^2.1.0
+  supabase: ^2.10.2
+  supabase_flutter: ^2.12.0
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  fl_chart: ^1.2.0
+  geolocator: ^14.0.2
+  flutter_displaymode: ^0.7.0
+  tflite_flutter: ^0.12.1
+  ultralytics_yolo: ^0.2.0
+  image_picker: ^1.2.1
+  webview_flutter: ^4.13.1
+  webview_flutter_android: ^4.10.13
+  intl: ^0.20.2
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - android/app/src/main/assets/best_float32.tflite
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  image_path: assets/icon/krop (2).png
